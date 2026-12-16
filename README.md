@@ -5,7 +5,7 @@ An end-to-end B2B manufacturing procurement and inventory risk dashboard built i
 
 ## Dashboard Preview
 ### 1. Procurement & Supplier Performance
-![Procurement & Supplier Performance] (01_procurement_supplier_performance.png)
+![Procurement & Supplier Performance](01_procurement_supplier_performance.png)
 
 ### 2. Inventory & Stock Risk
 ![Inventory & Stock Risk](02_inventory_stock_risk.png)
