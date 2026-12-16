@@ -1,0 +1,16 @@
+Product_ID,Product_Name,Category,Unit_Cost_USD,Reorder_Level,Current_Stock
+SKU-101,ABS Injection Housing A1,Molded Plastics,4.5,500,420
+SKU-102,Polycarbonate Lens Cover,Molded Plastics,2.8,800,1150
+SKU-103,Nylon Gear Assembly G4,Molded Plastics,6.2,400,180
+SKU-104,Silicone Gasket Ring 20mm,Molded Plastics,0.45,2000,2400
+SKU-201,M4 Stainless Hex Bolt (Box 100),Fasteners & Hardware,8.0,300,310
+SKU-202,CNC Aluminum Bracket B2,Fasteners & Hardware,12.5,250,95
+SKU-203,Spring Washer Kit,Fasteners & Hardware,3.2,600,780
+SKU-204,Steel Shaft Rod 150mm,Fasteners & Hardware,9.8,350,410
+SKU-301,Brushless DC Motor 24V,Electronics,28.0,150,60
+SKU-302,Optical Proximity Sensor,Electronics,19.5,200,230
+SKU-303,PCB Control Module v3,Electronics,34.0,120,145
+SKU-304,Thermal Cutoff Switch,Electronics,5.1,500,520
+SKU-401,Anti-Static Foam Insert,Packaging,1.15,1000,850
+SKU-402,Corrugated Export Carton L,Packaging,1.8,1200,1600
+SKU-403,Moisture Barrier Foil Bag,Packaging,0.65,1500,1900
