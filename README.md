@@ -5,10 +5,10 @@ An end-to-end B2B manufacturing procurement and inventory risk dashboard built i
 
 ## Dashboard Preview
 ### 1. Procurement & Supplier Performance
-![Procurement & Supplier Performance](images/01_procurement_supplier_performance.png)
+![Procurement & Supplier Performance] (01_procurement_supplier_performance.png)
 
 ### 2. Inventory & Stock Risk
-![Inventory & Stock Risk](images/02_inventory_stock_risk.png)
+![Inventory & Stock Risk](02_inventory_stock_risk.png)
 
 ## Data Model & Technical Architecture
 * **Star Schema Design:** Modeled `Fact_Purchase_Orders` (600 transactions) connected via one-to-many relationships to `Dim_Suppliers`, `Dim_Products`, and a custom DAX `Dim_Calendar` table.
